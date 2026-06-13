@@ -56,3 +56,6 @@ python analysis.py
 - Y  
 - ENTER  
 
+
+<img width="617" height="397" alt="image" src="https://github.com/user-attachments/assets/6a94e17f-2b70-4d14-b6fc-9eaf037a95e1" />
+
